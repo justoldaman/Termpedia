@@ -1,0 +1,8 @@
+## all files to ignore
+.env
+.venv
+*.txt
+__pycache__/
+
+## all files not to ignore
+
