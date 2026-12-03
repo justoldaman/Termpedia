@@ -1,4 +1,6 @@
-<HomeScreen>:
+<home_screen>:
+    cols: 1
+
     # 1. Main Background
     canvas.before:
         Color:
@@ -7,7 +9,28 @@
             pos: self.pos
             size: self.size
 
-	GridLayout:
-		Label: 
-			text: "Fuck all"
-	
+    BoxLayout:
+        orientation: 'vertical'
+
+        # Top Header Bar
+        GridLayout:
+            cols: 3
+            size_hint_y: None
+            height: 0.1 
+
+            canvas.before:
+                Color:
+                    rgba: app.theme['colors']['title_bg']
+                Rectangle:
+                    pos: self.pos
+                    size: self.size
+
+            Label:
+                text: "Home & Search"
+                color: app.theme['colors']['title_text']
+
+        # Main Body Content
+        GridLayout:
+        	Label:
+            	text: "Home screen test"
+            	color: app.theme['colors']['card_body']

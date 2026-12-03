@@ -63,5 +63,5 @@ class main_config():
 
 if __name__ == "__main__":
     mc = main_config()
-    print(mc.load_theme('dark'))        
+    print(mc.save_theme('dark'))        
     
