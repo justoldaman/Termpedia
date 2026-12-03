@@ -1,3 +1,4 @@
 {
-	"db-path":"term_lib.db"
+    "db-path": "data/term_lib.json",
+    "theme": "light"
 }
